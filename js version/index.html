@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Miffy Fits</title>
+  <style>
+    body { text-align: center; font-family: sans-serif; background: #d6e9ff; }
+    #stage { position: relative; width: 200px; height: 250px; margin: auto; }
+    #stage img { position: absolute; top: 0; left: 0; width: 200px; }
+    .buttons { margin-top: 20px; }
+    button { margin: 5px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h2>Miffy Fits</h2>
+  <p>Customize Miffy’s fit!</p>
+
+
+  <!-- My starting fits -->
+  <div id="stage">
+    <img src="assets/base.png" id="base">
+    <img src="assets/outfit1.png" id="outfit">
+    <img src="assets/bow1.png" id="bow">
+    <img src="assets/shoe1.png" id="shoes">
+  </div>
+
+  <div class="buttons">
+    <button onclick="changeOutfit()">👕 Outfit</button>
+    <button onclick="changeBow()">🎀 Bow</button>
+    <button onclick="changeShoes()">👟 Shoes</button>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
